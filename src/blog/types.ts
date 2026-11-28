@@ -9,6 +9,8 @@ export interface BlogPostMeta {
   id: string;
   slug: string;
   title: string;
+  seoTitle?: string;
+  metaDescription?: string;
   author: string;
   readTime: string;
   date?: string;

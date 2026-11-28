@@ -79,8 +79,8 @@ export default function BlogPost({ slug: propSlug }: BlogPostProps) {
   return (
     <>
       <SEO
-        title={`${post.title} — Padmini Janaki`}
-        description={post.excerpt}
+        title={post.seoTitle || `${post.title} — Padmini Janaki`}
+        description={post.metaDescription || post.excerpt}
         pathname={`/blog/${post.slug}`}
       />
       <motion.div
